@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manish Raj — AI Systems &amp; Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Manish Raj (IIT Bhubaneswar '28) — LLM Agents, Tool Use, Structured Outputs, Evaluation, Model Optimization, and FastAPI Backend Engineering." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Manish Raj — AI Systems &amp; Software Engineer Portfolio" />
+  <meta property="og:description" content="Building tool-using LLM agents with verification, structured-output ML pipelines, and reliable Python backends. B.Tech IIT Bhubaneswar (2024–2028)." />
+  <meta name="theme-color" content="#0b0f17" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0f17'/><text x='50%' y='54%' dominant-baseline='central' text-anchor='middle' font-family='monospace' font-weight='700' font-size='52' fill='%2338bdf8'>MR</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Manish Raj Home">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-text">manish.raj</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#focus">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>IIT Bhubaneswar &rsquo;28 &bull; Seeking Summer 2027 SWE / AI Internships</span>
+        </div>
+
+        <h1 class="hero-title">
+          Manish Raj
+          <span class="hero-subtitle">Building tool-using LLM agents, evaluated ML pipelines, and reliable Python backends.</span>
+        </h1>
+
+        <p class="hero-lead">
+          3rd-year B.Tech undergraduate at <strong>IIT Bhubaneswar</strong> (CGPA 7.75/10). Hands-on with autonomous browser agents, structured JSON LLM routing, inference optimization, and FastAPI backend systems &mdash; backed by 500+ LeetCode solutions (1800+ rating).
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">Explore Systems &amp; Projects</a>
+          <a class="btn btn-secondary" href="https://github.com/ManishBeast" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/manish-raj-577506326/" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+          <a class="btn btn-secondary" href="https://leetcode.com/u/ManishBeast/" target="_blank" rel="noopener noreferrer">
+            LeetCode (1800+)
+          </a>
+        </div>
+
+        <div class="metrics-strip" aria-label="Key metrics">
+          <div class="metric-card">
+            <div class="metric-value">10th <span class="metric-unit">/ IITs</span></div>
+            <div class="metric-label">Inter IIT Tech Meet 14.0 (ISRO GeoNLI Challenge)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">500+ <span class="metric-unit">/ 1800+</span></div>
+            <div class="metric-label">LeetCode Problems Solved &amp; Contest Rating</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">-24.3% <span class="metric-unit">latency</span></div>
+            <div class="metric-label">DistilBERT CPU Speedup (-39.3% Size via INT8)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">0.6068 <span class="metric-unit">recall</span></div>
+            <div class="metric-label">DIOR-R Grounding (up from 0.3087 baseline)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE ENGINEERING PILLARS -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Engineering Focus</span>
+          <h2>How I Build AI &amp; Backend Systems</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-index">01</div>
+            <h3>LLM Agents &amp; Tool Use</h3>
+            <p>
+              Built <strong>OpsPilot</strong>: an autonomous browser-operating agent with persistent lesson memory, ambiguous-intent clarification, human approval gates before writes, and multi-provider rate-limit fallback across Gemini, Groq, OpenAI, and Anthropic.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-index">02</div>
+            <h3>Structured Outputs &amp; Evaluation</h3>
+            <p>
+              Engineered <strong>Qwen2.5-1.5B</strong> structured JSON query parsers for model routing, fine-tuned <strong>Qwen2.5-VL-3B</strong> on 10k images, and built deterministic field-by-field verifiers so agent success never relies on self-reporting.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-index">03</div>
+            <h3>Reliable Python Backends</h3>
+            <p>
+              Designed layered <strong>FastAPI + SQLAlchemy + Pydantic</strong> services with double-entry ledgers, idempotent flags against concurrent cron retries, Dockerized ML inference endpoints, and automated <code>pytest</code> suites.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <span class="section-kicker">Selected Work</span>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+            <button class="filter-btn" type="button" data-filter="agents" role="tab" aria-selected="false">LLM &amp; Agents</button>
+            <button class="filter-btn" type="button" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+            <button class="filter-btn" type="button" data-filter="ml" role="tab" aria-selected="false">ML &amp; Optimization</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: OpsPilot -->
+          <article class="project-card project-featured" data-categories="agents backend">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag tag-accent">Featured &bull; Autonomous Agent</span>
+                <span class="project-date">Oct 2026</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip" href="https://drive.google.com/file/d/1ugB6FF9GdIPtgg5YRyUOeXaj6r5lMHmv/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  Demo Video (5m) &nearr;
+                </a>
+                <a class="link-chip link-chip-primary" href="https://github.com/ManishBeast/CentraAlign" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>OpsPilot &mdash; Autonomous AI Task Worker</h3>
+            <p class="project-summary">
+              End-to-end AI agent that converts plain-English business requests into verified browser actions (e.g., extracting vendor invoices and entering them into an internal ERP) without hallucinated completions.
+            </p>
+
+            <div class="arch-flow" aria-label="OpsPilot execution loop">
+              <span>Goal</span> &rarr; <span>Understand</span> &rarr; <span>Plan</span> &rarr; <span>Execute</span> &rarr; <span>Observe</span> &rarr; <span>Adapt</span> &rarr; <span>Verify</span> &rarr; <span>Report</span>
+            </div>
+
+            <ul class="project-bullets">
+              <li><strong>Modular Agent Core:</strong> Separated into <code>planner.py</code>, <code>executor.py</code>, <code>memory.py</code>, <code>approval.py</code>, <code>llm_pool.py</code>, and <code>verifier.py</code> with Flask web UI (<code>web.py</code>) and CLI runner.</li>
+              <li><strong>Deterministic Verification:</strong> Non-LLM checker independently re-reads the vendor page and ERP API state field by field; blocks duplicate entries and requests human approval before writes.</li>
+              <li><strong>Production Resilience:</strong> Ordered multi-provider <code>LLM_CHAIN</code> fallback automatically benches rate-limited models and preserves full disk audit trails + persistent learned lessons.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>Python</span><span>browser-use</span><span>LLM Tool Use</span><span>Agent Memory</span><span>Flask</span><span>YAML</span><span>Pytest</span>
+            </div>
+          </article>
+
+          <!-- Project 2: User Payout Management System -->
+          <article class="project-card" data-categories="backend">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag">Backend LLD &amp; REST API</span>
+                <span class="project-date">Jul 2026</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip link-chip-primary" href="https://github.com/ManishBeast/user-payout-system" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>User Payout Management System</h3>
+            <p class="project-summary">
+              Production-oriented backend service for affiliate sales reconciliation and wallet payouts, built with clean domain separation and strict financial auditability.
+            </p>
+
+            <ul class="project-bullets">
+              <li><strong>Double-Entry Ledger:</strong> Uses an append-only <code>WalletTransaction</code> ledger rather than mutable balance overwrites, guaranteeing an auditable trail for advances, settlements, and recoveries.</li>
+              <li><strong>Idempotency &amp; Concurrency Safety:</strong> Enforces an <code>advance_paid</code> state guard so concurrent <code>/process-advances</code> cron triggers never double-disburse payouts.</li>
+              <li><strong>Clean Layered Architecture:</strong> Organized into <code>routes</code>, <code>services</code>, <code>repositories</code>, and <code>models</code> with auto-generated Swagger/OpenAPI docs via FastAPI &amp; Pydantic.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>FastAPI</span><span>SQLAlchemy</span><span>Pydantic</span><span>Uvicorn</span><span>REST API</span><span>OpenAPI</span>
+            </div>
+          </article>
+
+          <!-- Project 3: GeoNLI -->
+          <article class="project-card" data-categories="agents ml backend">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag">ISRO &bull; Inter IIT 14.0 (Rank 10)</span>
+                <span class="project-date">Oct &ndash; Dec 2025</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip link-chip-primary" href="https://github.com/ManishBeast/SUPARCO" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>GeoNLI &mdash; Vision-Language AI for Satellite Imagery</h3>
+            <p class="project-summary">
+              Multi-pipeline geospatial AI platform for Visual Question Answering (VQA), captioning, and oriented bounding-box (OBB) object grounding on high-resolution remote sensing imagery.
+            </p>
+
+            <ul class="project-bullets">
+              <li><strong>Structured LLM Routing:</strong> Used <strong>Qwen2.5-1.5B</strong> to parse natural-language queries into structured JSON attributes (color, category, ordinal, spatial params) to route into YOLOv8-M-OBB.</li>
+              <li><strong>VLM Fine-Tuning &amp; Evaluation:</strong> Fine-tuned <strong>Qwen2.5-VL-3B</strong> on 10k satellite images (eval score <code>0.6313 &rarr; 0.7375</code>); VRSBench VQA reached <strong>61.84%</strong> numerical accuracy &amp; <strong>90.62%</strong> semantic precision.</li>
+              <li><strong>Consensus OBB Fusion:</strong> Combined GroundingDINO + SAM + YOLOv8-M-OBB on DIOR-R, doubling grounding recall (<code>0.3087 &rarr; 0.6068</code>), served via a Dockerized backend.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>Qwen2.5-VL-3B</span><span>Structured JSON</span><span>GroundingDINO</span><span>SAM</span><span>YOLOv8-OBB</span><span>Docker</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Transformer Compression -->
+          <article class="project-card" data-categories="ml">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag">Research &bull; Inference Optimization</span>
+                <span class="project-date">Nov 2025 &ndash; Jan 2026</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip link-chip-primary" href="https://github.com/ManishBeast/transformer-inference-optimization" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>Transformer Model Compression Pipeline</h3>
+            <p class="project-summary">
+              End-to-end compression and benchmarking suite evaluating FP32 vs. pruned, quantized, and distilled Transformers (DistilBERT &amp; ELECTRA-Small) for low-latency CPU serving.
+            </p>
+
+            <ul class="project-bullets">
+              <li><strong>39.3% Smaller Footprint:</strong> Compressed DistilBERT from <code>313.30 MB</code> to <code>190.13 MB</code> using Global L1 Unstructured Pruning (30% sparsity) and Dynamic INT8 Quantization.</li>
+              <li><strong>24.3% Faster CPU Inference:</strong> Cut latency from <code>1.0450s</code> to <code>0.7907s</code> while retaining <strong>82.5%</strong> accuracy via Student&ndash;Teacher Knowledge Distillation.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>PyTorch</span><span>Hugging Face</span><span>INT8 Quantization</span><span>L1 Pruning</span><span>Distillation</span>
+            </div>
+          </article>
+
+          <!-- Project 5: Jigsaw Puzzle Solver -->
+          <article class="project-card" data-categories="ml">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag">Deep Learning &bull; Seq2Seq</span>
+                <span class="project-date">Jan 2026</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip link-chip-primary" href="https://github.com/ManishBeast/ML_hackathon" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>Deep Learning 3&times;3 Jigsaw Puzzle Solver</h3>
+            <p class="project-summary">
+              CNN-LSTM sequence-to-sequence architecture that learns spatial tile embeddings and relational order to reconstruct shuffled 3&times;3 image puzzles.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Encoded 128&times;128 image tiles into 128-dimensional embeddings via Global Average Pooling (GAP) and modeled pairwise spatial order with an LSTM relational head.</li>
+              <li>Built a memory-optimized custom Python mini-batch pipeline, reaching <strong>50.69%</strong> full-grid reconstruction accuracy over 45 epochs.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>TensorFlow</span><span>Keras</span><span>CNN-LSTM</span><span>Python Data Pipeline</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & ACHIEVEMENTS -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Track Record</span>
+          <h2>Experience &amp; Achievements</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-col">
+            <h3 class="col-title">Experience</h3>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <strong>ML Systems Research Intern &mdash; Model Compression</strong>
+                <span>Nov 2025 &ndash; Jan 2026</span>
+              </div>
+              <div class="timeline-org">Indian Institute of Technology Bhubaneswar</div>
+              <p>Built and benchmarked pruning, INT8 quantization, and student&ndash;teacher distillation pipelines on DistilBERT, reducing model size by 39.3% and CPU latency by 24.3%.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <strong>Official Team Member &mdash; ISRO GeoNLI Challenge</strong>
+                <span>Dec 2025</span>
+              </div>
+              <div class="timeline-org">Inter IIT Tech Meet 14.0 &bull; 10th Rank among IITs</div>
+              <p>Co-architected Vision-Language Model fine-tuning, VQA, structured LLM query parsing, and Consensus OBB Fusion object grounding pipelines for satellite imagery.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <strong>B.Tech in Mechanical Engineering</strong>
+                <span>2024 &ndash; 2028</span>
+              </div>
+              <div class="timeline-org">Indian Institute of Technology Bhubaneswar &bull; CGPA: 7.75/10</div>
+              <p>Self-driven software, backend, and AI systems builder alongside core engineering coursework.</p>
+            </div>
+          </div>
+
+          <div class="timeline-col">
+            <h3 class="col-title">Problem Solving &amp; Recognition</h3>
+
+            <div class="achievement-card">
+              <div class="achievement-stat">500+ / 1800+</div>
+              <div>
+                <strong>Competitive Coding &amp; Algorithms</strong>
+                <p>Solved 500+ problems on <a href="https://leetcode.com/u/ManishBeast/" target="_blank" rel="noopener noreferrer">LeetCode</a> (1800+ contest rating) with C++ solutions tracked in <a href="https://github.com/ManishBeast/LEETCODE-GRINDING" target="_blank" rel="noopener noreferrer">LEETCODE-GRINDING</a>.</p>
+              </div>
+            </div>
+
+            <div class="achievement-card">
+              <div class="achievement-stat">2&times; Finalist</div>
+              <div>
+                <strong>ML Hackathon &mdash; Tech Zephyr, IIT Bhubaneswar</strong>
+                <p>Selected twice as finalist for rapid prototyping and end-to-end ML system delivery under hackathon time constraints.</p>
+              </div>
+            </div>
+
+            <div class="achievement-card">
+              <div class="achievement-stat">Leadership</div>
+              <div>
+                <strong>Cross-Functional Campus Teams</strong>
+                <p>Active member of D-Groovers (Dance Club) and Cinewave (Acting Club), coordinating performances and institute-level cultural event logistics.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technical Stack</span>
+          <h2>Tools &amp; Capabilities</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>LLM &amp; Agent Engineering</h3>
+            <div class="skill-tags">
+              <span>Prompt Engineering</span>
+              <span>Tool Use &amp; Browser Agents</span>
+              <span>Structured JSON Outputs</span>
+              <span>Multi-Provider Fallback</span>
+              <span>Output Verification</span>
+              <span>Qwen2.5-VL / Qwen2.5</span>
+              <span>Hugging Face</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Backend &amp; Infrastructure</h3>
+            <div class="skill-tags">
+              <span>FastAPI</span>
+              <span>Flask</span>
+              <span>SQLAlchemy</span>
+              <span>Pydantic</span>
+              <span>REST APIs / OpenAPI</span>
+              <span>Docker</span>
+              <span>Pytest</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>ML &amp; Computer Vision</h3>
+            <div class="skill-tags">
+              <span>PyTorch</span>
+              <span>TensorFlow &amp; Keras</span>
+              <span>Fine-Tuning</span>
+              <span>INT8 Quantization</span>
+              <span>Pruning &amp; Distillation</span>
+              <span>YOLOv8-OBB</span>
+              <span>GroundingDINO &amp; SAM</span>
+              <span>OpenCV</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Languages &amp; CS Core</h3>
+            <div class="skill-tags">
+              <span>Python</span>
+              <span>C++</span>
+              <span>Java</span>
+              <span>SQL</span>
+              <span>Data Structures &amp; Algorithms</span>
+              <span>Object-Oriented Design</span>
+              <span>NumPy &amp; Pandas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-kicker">Get In Touch</span>
+            <h2>Let&rsquo;s Build Together</h2>
+            <p>
+              Open to Software Engineering and AI Engineering internships starting May 2027 (including on-site roles in Gurugram / Bengaluru / remote). Fastest response via email or LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <button id="copyEmailBtn" class="btn btn-primary" type="button" data-email="manishraj0424@gmail.com">
+              Copy Email: manishraj0424@gmail.com
+            </button>
+            <a class="btn btn-secondary" href="mailto:manishraj0424@gmail.com">Send Email</a>
+            <a class="btn btn-secondary" href="tel:+918578890039">+91 8578890039</a>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://github.com/ManishBeast" target="_blank" rel="noopener noreferrer">github.com/ManishBeast</a>
+            <span>&bull;</span>
+            <a href="https://www.linkedin.com/in/manish-raj-577506326/" target="_blank" rel="noopener noreferrer">linkedin.com/in/manish-raj-577506326</a>
+            <span>&bull;</span>
+            <a href="https://leetcode.com/u/ManishBeast/" target="_blank" rel="noopener noreferrer">leetcode.com/u/ManishBeast</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Manish Raj &bull; IIT Bhubaneswar</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
