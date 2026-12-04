@@ -155,7 +155,7 @@
           </div>
 
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All (6)</button>
             <button class="filter-btn" type="button" data-filter="agents" role="tab" aria-selected="false">LLM &amp; Agents</button>
             <button class="filter-btn" type="button" data-filter="backend" role="tab" aria-selected="false">Backend</button>
             <button class="filter-btn" type="button" data-filter="ml" role="tab" aria-selected="false">ML &amp; Optimization</button>
@@ -163,7 +163,41 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: OpsPilot -->
+          <!-- Project 1: RoleScout AI -->
+          <article class="project-card project-featured" data-categories="agents backend ml">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-tag tag-accent">Flagship &bull; Semantic Search &amp; Agent</span>
+                <span class="project-date">Dec 2026</span>
+              </div>
+              <div class="project-links">
+                <a class="link-chip link-chip-primary" href="rolescout/">
+                  Live Interactive Demo &nearr;
+                </a>
+              </div>
+            </div>
+
+            <h3>RoleScout AI &mdash; Hybrid Job Search, Personalization &amp; Tool-Using Agent</h3>
+            <p class="project-summary">
+              Production-style FastAPI + Python AI system combining hybrid vector/BM25 semantic retrieval over daily-changing job postings, online personalization reranking, a stateful tool-calling agent, and an automated retrieval + LLM output evaluation harness.
+            </p>
+
+            <div class="arch-flow" aria-label="RoleScout AI pipeline">
+              <span>Query / Chat</span> &rarr; <span>Structured JSON + Repair</span> &rarr; <span>BM25 + Dense RRF</span> &rarr; <span>Personalized Rerank</span> &rarr; <span>Tool Memory</span> &rarr; <span>Eval Harness</span>
+            </div>
+
+            <ul class="project-bullets">
+              <li><strong>Hybrid Retrieval &amp; Daily Churn:</strong> Fuses BM25 lexical matching with L2-normalized SVD semantic embeddings via Reciprocal Rank Fusion (RRF), plus SQLite incremental upserts &amp; tombstone expiry filtering (<code>P95: 2.17ms</code>).</li>
+              <li><strong>Tool-Using Agent &amp; Memory:</strong> Validates structured intent JSON with schema-repair retries, executes <code>search_jobs</code>, <code>analyze_skill_gap</code>, <code>update_candidate_memory</code>, and <code>shortlist_job</code>, and adapts ranking weights from live <code>like</code>/<code>dismiss</code> feedback.</li>
+              <li><strong>Automated Eval Suite:</strong> Measured <code>Recall@3: 1.00</code>, <code>MRR@5: 0.933</code>, <code>NDCG@5: 0.945</code>, <code>100%</code> schema-repair recovery, and <code>100%</code> groundedness (zero hallucinated/expired jobs) with <code>4/4</code> passing <code>pytest</code> integration tests.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>Python</span><span>FastAPI</span><span>Pydantic</span><span>SQLite</span><span>BM25 + RRF</span><span>Scikit-learn</span><span>LLM Tool Use</span><span>Pytest</span>
+            </div>
+          </article>
+
+          <!-- Project 2: OpsPilot -->
           <article class="project-card project-featured" data-categories="agents backend">
             <div class="project-top">
               <div class="project-meta">
